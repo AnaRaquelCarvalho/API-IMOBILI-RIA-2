@@ -1,0 +1,8 @@
+function ghcep {
+    gh copilot explain "Responda em português: $args"
+}
+
+function ghcsp {
+    gh copilot suggest "Responda em português: $args"
+}
+notepad $PROFILE
